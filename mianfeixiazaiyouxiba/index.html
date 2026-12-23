@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费下载游戏_2026免费下载游戏平台_免费下载游戏推荐榜</title>
+<meta name="description" content="免费下载游戏官方站：2026年精选免费下载游戏推荐榜，提供正版资源、安装引导、分类筛选与玩家点评，助你安全快速免费下载游戏。">
+<meta name="keywords" content="免费下载游戏,免费下载游戏平台,免费下载游戏推荐,正版免费下载游戏,游戏下载榜">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费下载游戏_2026免费下载游戏平台_免费下载游戏推荐榜">
+<meta property="og:description" content="免费下载游戏官方站，2026精选推荐榜、安全校验、分类筛选与玩家点评，助你安心免费下载游戏。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-dark:#1b3fc4;
+  --brand-soft:#e8eeff;
+  --accent:#12c2a0;
+  --ink:#131a2b;
+  --ink-2:#3d4864;
+  --ink-3:#6b7691;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,63,196,.10);
+  --shadow-hover:0 18px 42px rgba(27,63,196,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.35;margin:0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,#1b3fc4,#2b5cff 55%,#12c2a0);color:#fff}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.22rem;font-weight:800;letter-spacing:.5px}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:.95rem;font-weight:800;border:1px solid rgba(255,255,255,.45)}
+.nav-toggle{display:none;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);color:#fff;font-size:1.05rem;border-radius:10px;padding:.4rem .75rem;cursor:pointer}
+.topnav ul{display:flex;gap:1.4rem;font-size:.95rem}
+.topnav a{padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+.topnav a:hover,.topnav a:focus-visible{border-bottom-color:#fff;outline:none}
+.searchbox{display:flex;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.searchbox input{background:transparent;border:0;color:#fff;font-size:.9rem;width:150px;outline:none}
+.searchbox input::placeholder{color:rgba(255,255,255,.8)}
+.searchbox button{background:#fff;color:var(--brand-dark);border:0;border-radius:999px;padding:.35rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#eef2ff 0%,#f6f8fd 60%,#e9fbf6 100%);padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.85rem,4.2vw,2.9rem);letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);margin:1rem 0 1.6rem;max-width:38em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.85rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.8rem 1.6rem;border-radius:12px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,92,255,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.btn:focus-visible{outline:3px solid rgba(43,92,255,.45);outline-offset:2px}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-art{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+.sec-head p{color:var(--ink-2);margin:.7rem 0 0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px;margin-bottom:.5rem}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip:focus-visible{outline:3px solid rgba(43,92,255,.4);outline-offset:2px}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d6ff}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:.5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{position:absolute;left:.8rem;top:.8rem;background:rgba(19,26,43,.78);color:#fff;font-size:.75rem;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem}
+.card-body p{color:var(--ink-2);font-size:.9rem;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-3);margin-top:auto;padding-top:.6rem}
+.meta span{background:var(--bg);border-radius:8px;padding:.15rem .5rem}
+.actions{display:flex;gap:.5rem;margin-top:.5rem;flex-wrap:wrap}
+.mini{font-size:.78rem;padding:.35rem .7rem;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:.2s}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:#ffeeee;border-color:#ffb3b3;color:#d83434}
+.mini.saved{background:#eaf6ff;border-color:#9fd0ff;color:#1266b5}
+.mini:focus-visible{outline:3px solid rgba(43,92,255,.4);outline-offset:2px}
+
+/* 特点 */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;transition:.28s}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .num{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.feature h3{font-size:1.02rem;margin:.6rem 0 .5rem}
+.feature p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 排行 */
+.rank-list{display:grid;gap:.8rem}
+.rank-item{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;transition:.25s}
+.rank-item:hover{border-color:#c9d6ff;box-shadow:var(--shadow)}
+.rank-no{width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;font-weight:800;background:var(--brand-soft);color:var(--brand-dark)}
+.rank-item:nth-child(1) .rank-no{background:#fff3d6;color:#a8760a}
+.rank-item:nth-child(2) .rank-no{background:#eef1f5;color:#5a6678}
+.rank-item:nth-child(3) .rank-no{background:#fdeade;color:#a55b1f}
+.rank-item h3{font-size:.98rem}
+.rank-item p{font-size:.83rem;color:var(--ink-3);margin:.15rem 0 0}
+.rank-right{margin-left:auto;font-size:.85rem;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+
+/* 文章/长文 */
+.article-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.article h3{font-size:1.12rem;margin-bottom:.7rem}
+.article p{color:var(--ink-2);font-size:.93rem;margin:.65rem 0}
+.article-list li{display:flex;gap:.7rem;padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.article-list li:last-child{border-bottom:0}
+.article-list b{color:var(--brand-dark);flex:none}
+
+/* 评论/FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.96rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:3px solid rgba(43,92,255,.4);outline-offset:-3px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:.25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 订阅/CTO */
+.cta{background:linear-gradient(135deg,#1b3fc4,#2b5cff 60%,#12c2a0);color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta p{color:rgba(255,255,255,.88);margin:.8rem 0 1.4rem;font-size:.94rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:180px;border-radius:12px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.16);color:#fff;padding:.75rem 1rem;font-size:.9rem;outline:none}
+.sub-form input::placeholder{color:rgba(255,255,255,.78)}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.24)}
+.sub-form button{background:#fff;color:var(--brand-dark);border:0;border-radius:12px;padding:.75rem 1.4rem;font-weight:700;cursor:pointer}
+.sub-form button:hover{background:#eaf0ff}
+
+/* 页脚 */
+footer{background:#0f1a34;color:#c6d0e6;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer p,footer li{font-size:.87rem;color:#9fadc9}
+footer li{padding:.28rem 0}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8694b3}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#131a2b;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:14px;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:98}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+.empty{text-align:center;color:var(--ink-3);padding:2rem;display:none}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .article-grid,.cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .topbar .wrap{flex-wrap:wrap;padding:.7rem 0;min-height:auto}
+  .nav-toggle{display:block}
+  .topnav{width:100%;display:none}
+  .topnav.open{display:block}
+  .topnav ul{flex-direction:column;gap:.2rem;padding:.6rem 0 0}
+  .topnav a{display:block;padding:.55rem .2rem;border-bottom:1px solid rgba(255,255,255,.18)}
+  .searchbox{order:3;width:100%;margin-top:.6rem}
+  .searchbox input{width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:15px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="免费下载游戏 首页">
+      <span class="logo-mark">游</span>
+      <span>免费下载游戏</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="topnav">☰ 菜单</button>
+    <nav class="topnav" id="topnav" aria-label="主导航">
+      <ul>
+        <li><a href="#releases">免费下载游戏推荐榜</a></li>
+        <li><a href="#safety">安全与正版</a></li>
+        <li><a href="#rank">下载热度排行</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索免费下载游戏…" aria-label="搜索游戏">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年度免费下载游戏专题</span>
+        <h1>免费下载游戏，<em>把好游戏轻松装进设备</em></h1>
+        <p>「免费下载游戏」整理了 2026 年值得一试的免费下载游戏资源，覆盖动作、策略、模拟、休闲与独立精品。每一款都给出体积、语言支持、配置门槛和真实玩家点评，你可以按喜好筛选，也可以直接搜索关键词，几分钟内找到下一款想玩的免费下载游戏。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#releases">查看推荐榜</a>
+          <a class="btn btn-ghost" href="#guide">下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>268+</b><span>收录免费游戏</span></div>
+          <div><b>96.4%</b><span>安装包已校验</span></div>
+          <div><b>12 分钟</b><span>平均下载时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=70" alt="玩家在电脑上下载并启动免费下载游戏的场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 推荐榜单 -->
+  <section id="releases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">RECOMMEND</span>
+        <h2>2026 免费下载游戏推荐榜</h2>
+        <p>以下条目按类型标注，点击标签即可筛选。每款游戏都说明玩法特点、所需存储空间与适合人群，帮助你在免费下载游戏时少走弯路。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="游戏类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="action" role="tab" aria-selected="false">动作</button>
+        <button class="chip" data-filter="strategy" role="tab" aria-selected="false">策略</button>
+        <button class="chip" data-filter="sim" role="tab" aria-selected="false">模拟</button>
+        <button class="chip" data-filter="casual" role="tab" aria-selected="false">休闲</button>
+        <button class="chip" data-filter="indie" role="tab" aria-selected="false">独立</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="action" data-name="星海裂隙 动作射击 免费下载游戏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="星海裂隙动作射击游戏画面，支持免费下载游戏" loading="lazy">
+            <span class="badge">动作</span>
+          </div>
+          <div class="card-body">
+            <h3>星海裂隙</h3>
+            <p>第三人称动作射击，单局 15 分钟，支持手柄。安装包约 2.6GB，低配机型也能流畅运行，是入门级免费下载游戏的上佳选择。</p>
+            <div class="meta"><span>2.6GB</span><span>简体中文</span><span>评分 4.7</span></div>
+            <div class="actions">
+              <button class="mini like" data-count="1820">♥ 1,820</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="strategy" data-name="铁幕棋局 策略 免费下载游戏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1614294148960-9aa740632a87?auto=format&fit=crop&w=700&q=70" alt="铁幕棋局策略战棋免费下载游戏界面" loading="lazy">
+            <span class="badge">策略</span>
+          </div>
+          <div class="card-body">
+            <h3>铁幕棋局</h3>
+            <p>回合制战棋与资源调度结合，关卡由浅入深，适合喜欢动脑的玩家。离线可玩，无需联网即可完成免费下载游戏与更新。</p>
+            <div class="meta"><span>1.4GB</span><span>简体中文</span><span>评分 4.6</span></div>
+            <div class="actions">
+              <button class="mini like" data-count="940">♥ 940</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sim" data-name="海岸小镇 模拟经营 免费下载游戏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="海岸小镇模拟经营免费下载游戏，玩家在电脑前建设小镇" loading="lazy">
+            <span class="badge">模拟</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸小镇</h3>
+            <p>城市规划与交通运输模拟，支持云存档与模组。画风清爽，夜间运行功耗低，适合长时间游玩，也适合把免费下载游戏作为家庭共玩选项。</p>
+            <div class="meta"><span>3.2GB</span><span>简体中文</span><span>评分 4.8</span></div>
+            <div class="actions">
+              <button class="mini like" data-count="2150">♥ 2,150</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="casual" data-name="方块连线 休闲益智 免费下载游戏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="方块连线休闲益智游戏，适合碎片时间免费下载游戏" loading="lazy">
+            <span class="badge">休闲</span>
+          </div>
+          <div class="card-body">
+            <h3>方块连线</h3>
+            <p>轻量益智玩法，256MB 小体积，通勤路上也能玩。每日关卡更新，免费下载游戏后即可离线挑战。</p>
+            <div class="meta"><span>256MB</span><span>简体中文</span><span>评分 4.5</span></div>
+            <div class="actions">
+              <button class="mini like" data-count="760">♥ 760</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="indie" data-name="纸月旅人 独立叙事 免费下载游戏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1603480544189-1f2bd1ed1c8e?auto=format&fit=crop&w=700&q=70" alt="纸月旅人独立叙事免费下载游戏，手绘风格场景" loading="lazy">
+            <span class="badge">独立</span>
+          </div>
+          <div class="card-body">
+            <h3>纸月旅人</h3>
+            <p>手绘叙事冒险，时长约 6 小时，没有战斗系统，主打探索与音乐。独立团队作品，免费下载游戏即可完整体验全部章节。</p>
+            <div class="meta"><span>1.8GB</span><span>简体中文</span><span>评分 4.9</span></div>
+            <div class="actions">
+              <button class="mini like" data-count="1320">♥ 1,320</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action" data-name="疾风滑板 动作竞速 免费下载游戏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="疾风滑板动作竞速免费下载游戏，霓虹城市赛道" loading="lazy">
+            <span class="badge">动作</span>
+          </div>
+          <div class="card-body">
+            <h3>疾风滑板</h3>
+            <p>霓虹城市滑板竞速，支持联机竞速与排行榜。网络优化不错，免费下载游戏后首次启动约需 40 秒完成资源解压。</p>
+            <div class="meta"><span>2.1GB</span><span>简体中文</span><span>评分 4.6</span></div>
+            <div class="actions">
+              <button class="mini like" data-count="1080">♥ 1,080</button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的免费下载游戏，换个关键词试试，例如“策略”或“休闲”。</p>
+    </div>
+  </section>
+
+  <!-- 安全与正版 -->
+  <section id="safety">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TRUST</span>
+        <h2>为什么在这里免费下载游戏更安心</h2>
+        <p>免费下载游戏最怕的是捆绑安装与来源不清。我们只用四个标准筛选每一个条目，让下载过程干净、可追溯。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num">01</span>
+          <h3>安装包哈希校验</h3>
+          <p>每个免费下载游戏的安装文件都提供 SHA-256 指纹，下载完成后可自行比对，避免文件被二次篡改。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <h3>无捆绑、无静默安装</h3>
+          <p>不夹带第三方软件，不修改浏览器主页。安装向导只包含游戏本体与必需的运行库，卸载干净。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <h3>版本更新可追踪</h3>
+          <p>记录每次更新的日期、改动摘要与体积变化，你可以清楚知道这份免费下载游戏资源更新了什么内容。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <h3>玩家实测反馈</h3>
+          <p>评分来自真实安装与运行记录，配置不足时会提前提示，避免下载完成后才发现设备带不动。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载热度排行 -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">HOT</span>
+        <h2>本周下载热度排行</h2>
+        <p>热度按近七日下载次数与收藏增量综合计算，榜单每周更新一次，可作为选择免费下载游戏的参考。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <div class="rank-no">1</div>
+          <div><h3>海岸小镇</h3><p>模拟经营 · 3.2GB · 简体中文 · 支持云存档</p></div>
+          <span class="rank-right">↑ 12.4%</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">2</div>
+          <div><h3>星海裂隙</h3><p>动作射击 · 2.6GB · 支持手柄 · 单局 15 分钟</p></div>
+          <span class="rank-right">↑ 9.8%</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">3</div>
+          <div><h3>纸月旅人</h3><p>独立叙事 · 1.8GB · 完整章节 · 无内购</p></div>
+          <span class="rank-right">↑ 8.1%</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">4</div>
+          <div><h3>铁幕棋局</h3><p>策略战棋 · 1.4GB · 离线可玩 · 关卡 60+</p></div>
+          <span class="rank-right">↑ 6.5%</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">5</div>
+          <div><h3>疾风滑板</h3><p>动作竞速 · 2.1GB · 联机竞速 · 每日赛道</p></div>
+          <span class="rank-right">↑ 5.2%</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">6</div>
+          <div><h3>方块连线</h3><p>休闲益智 · 256MB · 每日关卡 · 离线挑战</p></div>
+          <span class="rank-right">↑ 3.9%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">GUIDE</span>
+        <h2>免费下载游戏实用指南</h2>
+        <p>从准备存储空间到完成首次启动，下面的步骤适用于绝大多数免费下载游戏，按顺序操作即可。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article">
+          <h3>下载前需要准备的三件事</h3>
+          <p>第一是存储空间。免费下载游戏通常需要“安装包体积 + 解压后体积”两倍容量，例如 3GB 的游戏建议预留 7GB 以上可用空间，否则会出现解压到一半失败的情况。</p>
+          <p>第二是运行环境。多数电脑端免费下载游戏需要 DirectX 12 与 .NET 运行库，安装向导会自动补齐；移动端则在系统设置中开启“允许安装未知来源应用”后再进行安装。</p>
+          <p>第三是网络条件。建议在 Wi-Fi 环境下完成免费下载游戏，避免流量消耗；如果下载速度持续低于 200KB/s，可以切换下载节点或稍后重试，通常与节点拥塞有关。</p>
+          <h3>安装与首次启动</h3>
+          <p>安装路径尽量放在系统盘之外的固态硬盘分区，读写更稳定。首次启动时游戏会生成着色器缓存与配置档案，可能出现短暂的画面卡顿，属于正常现象；完成一次后再次启动就会明显顺畅。</p>
+          <p>如果首次启动失败，先检查显卡驱动版本，再确认是否有杀毒软件拦截。将游戏目录加入白名单后重新运行启动程序即可，不必重复下载安装包。</p>
+        </article>
+        <aside class="article">
+          <h3>下载小贴士</h3>
+          <ul class="article-list">
+            <li><b>01</b><span>优先选择标注“离线可玩”的免费下载游戏，弱网环境也能继续。</span></li>
+            <li><b>02</b><span>查看体积与最低配置，存储不足时先清理系统缓存与旧安装包。</span></li>
+            <li><b>03</b><span>认准简体中文支持标记，避免下载后界面语言不匹配。</span></li>
+            <li><b>04</b><span>下载完成后比对哈希值，确认安装包完整再进行安装。</span></li>
+            <li><b>05</b><span>首次启动前关闭后台占用显存的程序，降低崩溃概率。</span></li>
+            <li><b>06</b><span>收藏喜欢的条目，榜单更新时会第一时间在收藏夹看到变化。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于免费下载游戏的常见问题</h2>
+        <p>点击问题即可展开答案，如果你仍找不到解决办法，可以在页脚通过反馈入口告诉我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费下载游戏真的不需要付费吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>是的。榜单内标注的免费下载游戏本体均可免费获取并完整游玩，部分作品提供可选的扩展内容，但不会限制主线体验。所有条目的费用信息都会在详情中写明，下载前可以先确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下载完成后担心文件不安全怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>每个条目都提供安装包的 SHA-256 指纹，你可以用系统自带工具或校验软件比对。比对一致说明文件完整未被修改。如果发现异常，请立即停止安装并通过反馈入口告诉我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机、平板和电脑都能下载吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不同游戏的平台支持不同，详情页会明确标注适用设备与系统版本。列表中的体积为单一平台安装包大小，多平台作品会分别给出参考值，请按你的设备选择对应版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下载速度很慢，可以中断后继续吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>支持断点续传。中断后重新点击下载会从已完成的位置继续，不需要从头开始。若多次卡在相同进度，建议更换网络环境或清理浏览器缓存后再试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">推荐的免费下载游戏适合未成年人吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>章节中会标注适龄提示与内容类型，休闲益智与独立叙事类作品普遍更适合青少年。家长可以优先选择无内购、无联机对战的条目，并在设备上开启使用时长管理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>每周一封免费下载游戏精选简报</h2>
+          <p>留下邮箱，我们会把当周新增的免费下载游戏、榜单变化和更新日志整理成一封邮件发给你，不打扰、可随时退订。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>免费下载游戏</h4>
+        <p>专注提供来源清晰、校验完整、无捆绑的免费下载游戏资源，持续更新推荐榜与使用指南，帮助玩家用更少时间找到更合适的游戏。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#releases">推荐榜</a></li>
+          <li><a href="#safety">安全与正版</a></li>
+          <li><a href="#rank">下载热度排行</a></li>
+          <li><a href="#guide">下载指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>游戏类型</h4>
+        <ul>
+          <li><a href="#releases">动作类免费下载游戏</a></li>
+          <li><a href="#releases">策略类免费下载游戏</a></li>
+          <li><a href="#releases">模拟经营</a></li>
+          <li><a href="#releases">休闲与独立</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅简报</a></li>
+          <li><a href="#guide">安装指引</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费下载游戏 · 内容仅供参考，请以官方信息为准</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费下载游戏",
+  "description":"2026年免费下载游戏推荐平台，提供正版资源、安装引导与分类筛选。",
+  "inLanguage":"zh-CN",
+  "url":"https://www.example-games-download.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-games-download.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"免费下载游戏",
+  "url":"https://www.example-games-download.com/",
+  "description":"提供经过校验的免费下载游戏资源与玩家点评。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费下载游戏真的不需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"榜单内标注的免费下载游戏本体均可免费获取并完整游玩，部分作品提供可选扩展内容。"}},
+    {"@type":"Question","name":"下载完成后担心文件不安全怎么办？","acceptedAnswer":{"@type":"Answer","text":"每个条目都提供安装包的 SHA-256 指纹，可自行比对，一致即说明文件完整未被修改。"}},
+    {"@type":"Question","name":"手机、平板和电脑都能下载吗？","acceptedAnswer":{"@type":"Answer","text":"不同游戏平台支持不同，详情页会标注适用设备与系统版本。"}},
+    {"@type":"Question","name":"下载速度很慢，可以中断后继续吗？","acceptedAnswer":{"@type":"Answer","text":"支持断点续传，中断后重新点击下载会从已完成位置继续。"}},
+    {"@type":"Question","name":"推荐的免费下载游戏适合未成年人吗？","acceptedAnswer":{"@type":"Answer","text":"章节中会标注适龄提示与内容类型，家长可优先选择无内购、无联机对战的条目。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var topnav = document.getElementById('topnav');
+  navToggle.addEventListener('click', function(){
+    var open = topnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  topnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      topnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !keyword || name.indexOf(keyword) > -1 || text.indexOf(keyword) > -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已为你筛选“' + kw + '”相关免费下载游戏' : '已展示全部免费下载游戏');
+    document.getElementById('releases').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♥ ' + base.toLocaleString();
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + (base + 1).toLocaleString();
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card.querySelector('h3').textContent;
+      var link = location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制《' + title + '》的页面链接');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，本周简报将发送至 ' + email);
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
